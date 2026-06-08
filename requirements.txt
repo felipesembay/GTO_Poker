@@ -1,0 +1,49 @@
+# ─────────────────────────────────────────
+#  GTO Solver — requirements.txt
+#  Python >= 3.10
+# ─────────────────────────────────────────
+
+# ── Interface Gráfica ──────────────────────
+PyQt6==6.7.0
+PyQt6-Qt6==6.7.0
+PyQt6-sip==13.6.0
+pyqtgraph==0.13.7          # gráficos em tempo real dentro do PyQt6
+
+# ── Poker / Equidade ──────────────────────
+treys==0.1.8               # avaliador de mãos (rápido, em C)
+pokerkit==0.5.1            # abstrações de estado do jogo
+
+# ── Captura de Tela (app tempo real) ──────
+mss==9.0.1                 # screen capture rápido (multiplataforma)
+Pillow==10.3.0             # manipulação de imagens
+
+# ── Visão Computacional ───────────────────
+opencv-python==4.9.0.80
+pytesseract==0.3.10        # OCR — requer Tesseract instalado no SO
+easyocr==1.7.1             # OCR alternativo, mais robusto para nomes
+ultralytics==8.2.0         # YOLOv8 para detecção de cartas
+
+# ── Numérico / ML ─────────────────────────
+numpy==1.26.4
+scipy==1.13.0
+numba==0.60.0              # JIT para acelerar CFR
+scikit-learn==1.5.0
+
+# ── Banco de Dados ────────────────────────
+lmdb==1.4.1                # banco de soluções pré-computadas (rápido)
+sqlalchemy==2.0.30         # ORM para histórico de mãos
+aiosqlite==0.20.0
+
+# ── Utilitários ───────────────────────────
+pydantic==2.7.1            # validação de dados / modelos
+loguru==0.7.2              # logging
+rich==13.7.1               # terminal output formatado
+click==8.1.7               # CLI
+toml==0.10.2               # config files
+watchdog==4.0.0            # monitora pasta HH para HM2
+python-dotenv==1.0.1
+
+# ── Testes ────────────────────────────────
+pytest==8.2.0
+pytest-asyncio==0.23.6
+pytest-qt==4.4.0

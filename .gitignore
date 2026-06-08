@@ -1,0 +1,49 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Data gerada em runtime
+data/hand_histories/
+data/solutions/
+data/models/
+logs/
+hand_histories/
+*.pkl
+
+# Arquivos de sessão de hand history (formato YYYYMMDD)
+20??????-????????*.txt
+HH_*.txt
+
+# Ambiente
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code
+.claude/
+
+# Temporários
+{core,ui,utils,data
